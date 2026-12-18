@@ -1,0 +1,13 @@
+.temp_files/
+acp-sessions/
+
+.wrongstack/
+.design/
+*.tsbuildinfo
+.env*
+node_modules/
+dist/
+test-results/
+/.wrongstack/*
+!/.wrongstack/
+!/.wrongstack/project.json
